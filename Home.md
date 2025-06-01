@@ -1,1 +1,1 @@
-Welcome to the star wiki!
+Сервис рекомендаций банка "Стар"
